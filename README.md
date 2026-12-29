@@ -31,7 +31,7 @@ The browser submits each turn to the Next.js API. The API checks the player and 
 
 The recording shows a Dog Translator pitch, a rival selling at half price and a ₹3,00,000 counteroffer. The founder voice is synthetic. The game used local dialogue for some questions, Bulbul for spoken responses and live 105B for the final score.
 
-**Live game** — [Run locally](#start-on-windows-11) while the public deployment is pending.
+**[Play Pitch Please online](https://pitch-please-pi.vercel.app/)** · [Run locally](#start-on-windows-11)
 
 ![Pitch Please landing page](docs/home.png)
 

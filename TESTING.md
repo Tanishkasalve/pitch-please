@@ -26,6 +26,10 @@ Windows 11, Node 26.15.1, npm 11.21.3, Next.js 16.5.3 and desktop Chrome. Automa
 - Development playback sometimes repeated the same line. Autoplay now waits until the next animation frame and cancels when the component unmounts.
 - A later demo attempt did not receive a transcript. That attempt was excluded from the video. A failed service call can still require another attempt or text input.
 
-## Outside the verified scope
+## Public deployment
 
-The hosted Turso database and Vercel deployment require account access. Live speech was tested with prerecorded input, and the phone check used a desktop viewport. Live end-to-end tests focused on Solo Founder. The four browser tests exercise local judging. The simulated error transport is confined to the tests.
+The [Vercel production site](https://pitch-please-pi.vercel.app/) passed a full Solo Founder round in Chrome. A new account recorded a pitch, reviewed the Saaras transcript and submitted an edited pitch for Queue Buddy. Investor audio played. The player switched to Hindi and Hinglish, answered a surprise event and revealed all six decisions. The final screen showed a live Sarvam score of 74/100. The investor panel used local fallback for some questions. A funding comment played, the saved result returned after signing out and back in, and replay opened a new round.
+
+## Test limits
+
+Live speech was tested with prerecorded input, and the phone check used a desktop viewport. Live end-to-end tests focused on Solo Founder. The four browser tests exercise local judging. The simulated error transport is confined to the tests.

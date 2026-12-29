@@ -27,9 +27,9 @@ The browser submits each turn to the Next.js API. The API checks the player and 
 
 ## Demo and screenshots
 
-[Watch the 81-second gameplay demo](docs/PitchPlease-Demo.mp4) · [Demo script](DEMO.md) · [Test report](TESTING.md) · [Project audit](PitchPlease-Audit.md)
+[Watch the two-minute narrated demo](docs/PitchPlease-Demo.mp4) · [Demo script](DEMO.md) · [Test report](TESTING.md) · [Project audit](PitchPlease-Audit.md)
 
-The recording shows a Dog Translator pitch, a rival selling at half price and a ₹3,00,000 counteroffer. The founder voice is synthetic. The game used local dialogue for some questions, Bulbul for spoken responses and live 105B for the final score.
+The recording shows a Dog Translator pitch, a rival selling at half price and a ₹3,00,000 counteroffer. Bulbul voices the narration, founder and investors. The game used local dialogue for some questions and live 105B for the final score.
 
 **[Play Pitch Please online](https://pitch-please-pi.vercel.app/)** · [Run locally](#start-on-windows-11)
 
